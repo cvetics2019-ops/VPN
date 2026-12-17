@@ -4,8 +4,6 @@ vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?encryption=none&securit
 
 vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?encryption=none&security=none&type=tcp#📶 Работает на WI-FI
 
-vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?encryption=none&security=none&type=tcp#🔄 Обновление раз в день
-
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&headers=%7B%0A%20%20%22Host%22%3A%20%22%22%0A%7D#🇬🇧 Великобритания
 
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@185.178.208.140:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ&headers=%7B%0A%20%20%22Host%22%3A%20%22%22%0A%7D#🇬🇧 Великобритания
